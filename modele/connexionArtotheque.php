@@ -1,4 +1,3 @@
-
 <?php
 
 // Connexion à la base de données bddArtotheque
@@ -10,6 +9,4 @@ catch(Exception $e)
 {
     die('Erreur : '.$e->getMessage());
 }
-
-
-
+?>
